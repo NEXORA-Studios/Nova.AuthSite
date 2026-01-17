@@ -1,0 +1,10 @@
+{
+    "LoginSuccessful": {
+        "Title": "Login Successful",
+        "Description": "You can safely close this tab now."
+    },
+    "NotFound": {
+        "Title": "Uncharted Territory",
+        "Description": "Uh-oh, you weren’t meant to see this. Please close this tab~"
+    }
+}

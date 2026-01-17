@@ -1,0 +1,10 @@
+{
+    "LoginSuccessful": {
+        "Title": "账户登录成功",
+        "Description": "你现在可以安全关闭这个标签页了"
+    },
+    "NotFound": {
+        "Title": "未知领域",
+        "Description": "你本不应来到这里的，关掉这个标签页吧"
+    }
+}
